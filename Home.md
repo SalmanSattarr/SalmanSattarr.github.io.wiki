@@ -4,9 +4,15 @@
   </head>
   <body>
     <main>
-        <h2>Salman Sattar</h2> <hr></hr> 
-        <p><font color = "red"> This is my Wiki page on Github</font></p>
-        <h2>Table of Contents</h2><hr></hr> 
+        <h2>Salman Sattar</h2>
+        <p> This is my Wiki page on Github </p>
+        <hr></hr> 
+        <h2>Table of Contents</h2><hr></hr>
+        <ul><li>About me</li>
+            <li>LinkedIn</li>
+            <li>Youtube</li>
+            <li>Email</li></ul> 
+        <hr></hr> 
         <h2>Description</h2><hr></hr> 
         <h2>Installation</h2><hr></hr> 
         <h2>Usage</h2><hr></hr> 
